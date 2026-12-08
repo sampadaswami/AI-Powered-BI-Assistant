@@ -1,0 +1,241 @@
+Transaction_ID,Transaction_Date,Department,Expense_Category,Vendor,Budget_Amount,Actual_Amount,Approval_Status,Payment_Method
+TXN00001,2026-03-07,Operations,Software,Vendor A,85337,104352,Rejected,Bank Transfer
+TXN00002,2026-01-12,Operations,Travel,Vendor E,29390,66288,Approved,Bank Transfer
+TXN00003,2026-04-27,Administration,Software,Vendor E,79963,154803,Pending,Bank Transfer
+TXN00004,2026-02-01,HR,Professional Fees,Vendor C,96236,35707,Pending,Card
+TXN00005,2026-04-12,Operations,Software,Vendor E,113725,61112,Rejected,Card
+TXN00006,2026-03-28,Operations,Supplies,Vendor B,118275,109970,Approved,Bank Transfer
+TXN00007,2026-01-15,Administration,Software,Vendor A,128441,167199,Pending,Card
+TXN00008,2026-02-07,Technology,Utilities,Vendor E,83550,103997,Rejected,UPI
+TXN00009,2026-04-12,Administration,Software,Vendor A,132183,163838,Approved,Bank Transfer
+TXN00010,2026-03-07,HR,Utilities,Vendor D,122030,8342,Approved,Bank Transfer
+TXN00011,2026-02-15,HR,Travel,Vendor A,99643,148316,Rejected,Bank Transfer
+TXN00012,2026-04-18,HR,Utilities,Vendor C,26589,60801,Approved,UPI
+TXN00013,2026-03-20,Marketing,Professional Fees,Vendor E,125870,89259,Pending,Bank Transfer
+TXN00014,2026-01-24,Administration,Supplies,Vendor D,142029,134361,Rejected,Bank Transfer
+TXN00015,2026-02-18,Administration,Supplies,Vendor B,59977,147530,Rejected,Bank Transfer
+TXN00016,2026-02-07,Operations,Training,Vendor C,28420,155132,Pending,Bank Transfer
+TXN00017,2026-04-17,Marketing,Travel,Vendor B,81989,67823,Pending,Card
+TXN00018,2026-03-12,HR,Professional Fees,Vendor D,77438,117321,Approved,Card
+TXN00019,2026-04-20,Operations,Travel,Vendor C,139659,63539,Pending,UPI
+TXN00020,2026-01-02,HR,Software,Vendor E,109773,134650,Approved,UPI
+TXN00021,2026-01-22,Operations,Software,Vendor A,21739,128943,Rejected,Card
+TXN00022,2026-03-17,Marketing,Software,Vendor E,88562,79855,Pending,Card
+TXN00023,2026-03-14,Technology,Travel,Vendor C,110131,116854,Pending,Bank Transfer
+TXN00024,2026-01-17,Marketing,Professional Fees,Vendor A,66111,42506,Rejected,Card
+TXN00025,2026-01-14,Technology,Utilities,Vendor C,58638,160576,Approved,Card
+TXN00026,2026-04-24,HR,Training,Vendor C,134604,70226,Approved,UPI
+TXN00027,2026-02-15,Marketing,Professional Fees,Vendor C,91495,103443,Rejected,UPI
+TXN00028,2026-04-23,Administration,Software,Vendor B,27926,62771,Rejected,UPI
+TXN00029,2026-03-28,HR,Supplies,Vendor D,40027,38556,Pending,UPI
+TXN00030,2026-02-14,Marketing,Travel,Vendor C,114854,123582,Approved,Card
+TXN00031,2026-02-28,HR,Software,Vendor B,101908,18970,Rejected,UPI
+TXN00032,2026-02-22,Technology,Supplies,Vendor A,34427,87799,Pending,UPI
+TXN00033,2026-04-15,Marketing,Utilities,Vendor D,146422,116582,Approved,Bank Transfer
+TXN00034,2026-03-21,Technology,Professional Fees,Vendor A,24740,118293,Approved,UPI
+TXN00035,2026-04-06,HR,Professional Fees,Vendor A,147234,155993,Pending,Card
+TXN00036,2026-03-08,Operations,Supplies,Vendor E,33276,131240,Rejected,Card
+TXN00037,2026-03-28,Marketing,Utilities,Vendor A,52521,69534,Approved,Bank Transfer
+TXN00038,2026-04-26,HR,Supplies,Vendor D,106420,75161,Rejected,Bank Transfer
+TXN00039,2026-03-10,Marketing,Software,Vendor E,79304,49599,Rejected,Bank Transfer
+TXN00040,2026-04-17,Technology,Professional Fees,Vendor A,16689,23304,Approved,UPI
+TXN00041,2026-02-27,Marketing,Professional Fees,Vendor E,83130,93668,Approved,Card
+TXN00042,2026-04-13,Marketing,Travel,Vendor D,91938,142938,Rejected,UPI
+TXN00043,2026-04-29,Operations,Training,Vendor C,100836,144393,Pending,Card
+TXN00044,2026-02-27,HR,Utilities,Vendor C,102133,147595,Pending,Bank Transfer
+TXN00045,2026-03-25,Technology,Software,Vendor C,139946,7194,Pending,Card
+TXN00046,2026-03-06,Technology,Supplies,Vendor E,91241,53926,Rejected,UPI
+TXN00047,2026-04-19,HR,Travel,Vendor B,95048,26306,Rejected,UPI
+TXN00048,2026-01-21,Marketing,Professional Fees,Vendor B,51400,73725,Pending,UPI
+TXN00049,2026-04-01,HR,Supplies,Vendor C,92306,122208,Approved,Card
+TXN00050,2026-04-12,Marketing,Utilities,Vendor B,34083,101811,Pending,UPI
+TXN00051,2026-02-10,Administration,Utilities,Vendor C,20232,111881,Rejected,Bank Transfer
+TXN00052,2026-02-20,Technology,Training,Vendor A,64782,14471,Approved,Bank Transfer
+TXN00053,2026-04-23,Administration,Software,Vendor B,28962,75300,Rejected,Bank Transfer
+TXN00054,2026-03-27,Technology,Supplies,Vendor B,147322,58105,Approved,Bank Transfer
+TXN00055,2026-03-26,Administration,Utilities,Vendor B,125706,44647,Pending,UPI
+TXN00056,2026-02-04,Administration,Supplies,Vendor A,46227,147056,Approved,UPI
+TXN00057,2026-01-11,Operations,Professional Fees,Vendor B,20021,159860,Approved,Bank Transfer
+TXN00058,2026-04-14,Marketing,Software,Vendor C,95187,77685,Approved,Card
+TXN00059,2026-01-14,Marketing,Professional Fees,Vendor B,112571,77089,Approved,UPI
+TXN00060,2026-03-07,Marketing,Software,Vendor B,32060,124052,Pending,Card
+TXN00061,2026-04-24,Technology,Software,Vendor E,135416,107188,Approved,Card
+TXN00062,2026-03-03,Operations,Training,Vendor C,24242,41645,Rejected,UPI
+TXN00063,2026-03-16,Technology,Supplies,Vendor C,140611,19403,Rejected,Bank Transfer
+TXN00064,2026-03-01,Operations,Professional Fees,Vendor A,74902,168796,Rejected,Card
+TXN00065,2026-01-26,Administration,Software,Vendor D,38108,59055,Approved,UPI
+TXN00066,2026-01-03,Technology,Training,Vendor C,96084,145561,Approved,Bank Transfer
+TXN00067,2026-02-17,Marketing,Travel,Vendor C,38928,22499,Approved,UPI
+TXN00068,2026-03-18,HR,Training,Vendor D,49825,103971,Pending,Bank Transfer
+TXN00069,2026-03-25,HR,Training,Vendor D,105475,123960,Pending,Card
+TXN00070,2026-02-13,Operations,Utilities,Vendor B,138750,157853,Rejected,UPI
+TXN00071,2026-02-13,Administration,Training,Vendor A,100781,46224,Rejected,Bank Transfer
+TXN00072,2026-03-13,HR,Supplies,Vendor B,138753,157114,Approved,Bank Transfer
+TXN00073,2026-04-06,HR,Supplies,Vendor B,28778,82889,Rejected,Bank Transfer
+TXN00074,2026-04-02,Operations,Software,Vendor D,22399,110218,Pending,UPI
+TXN00075,2026-03-10,Administration,Software,Vendor D,30611,163086,Pending,UPI
+TXN00076,2026-02-15,Marketing,Travel,Vendor E,123944,133293,Pending,Bank Transfer
+TXN00077,2026-03-05,HR,Training,Vendor D,134757,96539,Rejected,Bank Transfer
+TXN00078,2026-01-14,Technology,Professional Fees,Vendor B,31155,149164,Rejected,UPI
+TXN00079,2026-04-07,HR,Training,Vendor C,121703,10818,Pending,Bank Transfer
+TXN00080,2026-03-08,Operations,Travel,Vendor D,62115,135246,Pending,Card
+TXN00081,2026-01-08,Technology,Travel,Vendor B,145887,120551,Pending,UPI
+TXN00082,2026-02-23,Administration,Professional Fees,Vendor E,111754,129300,Rejected,Card
+TXN00083,2026-02-28,Marketing,Supplies,Vendor D,135526,151426,Pending,Card
+TXN00084,2026-01-29,Technology,Software,Vendor D,65518,90085,Rejected,Bank Transfer
+TXN00085,2026-04-02,HR,Professional Fees,Vendor B,110283,38376,Approved,Bank Transfer
+TXN00086,2026-03-25,Administration,Software,Vendor E,113897,108168,Approved,Card
+TXN00087,2026-01-10,HR,Travel,Vendor A,74298,35068,Rejected,Card
+TXN00088,2026-04-15,Operations,Training,Vendor E,93995,80605,Approved,UPI
+TXN00089,2026-01-30,HR,Travel,Vendor C,45919,94109,Rejected,Bank Transfer
+TXN00090,2026-03-31,HR,Travel,Vendor C,133980,72506,Rejected,Bank Transfer
+TXN00091,2026-03-28,Marketing,Software,Vendor E,145110,95306,Rejected,Bank Transfer
+TXN00092,2026-04-06,Administration,Supplies,Vendor E,25794,83425,Pending,Bank Transfer
+TXN00093,2026-04-29,HR,Supplies,Vendor D,126965,20953,Rejected,UPI
+TXN00094,2026-03-06,Marketing,Utilities,Vendor A,138961,43138,Pending,UPI
+TXN00095,2026-02-19,Technology,Training,Vendor E,13878,32153,Rejected,Bank Transfer
+TXN00096,2026-04-11,Marketing,Travel,Vendor C,125186,10655,Pending,Bank Transfer
+TXN00097,2026-04-10,Operations,Supplies,Vendor D,53135,163810,Approved,Bank Transfer
+TXN00098,2026-04-25,HR,Travel,Vendor C,104710,94116,Rejected,UPI
+TXN00099,2026-03-10,Marketing,Software,Vendor C,135763,163171,Approved,UPI
+TXN00100,2026-03-02,Technology,Supplies,Vendor C,116097,104678,Rejected,Card
+TXN00101,2026-04-22,Technology,Professional Fees,Vendor B,105623,124661,Rejected,Bank Transfer
+TXN00102,2026-03-23,HR,Professional Fees,Vendor A,100334,138046,Rejected,Card
+TXN00103,2026-03-07,Marketing,Software,Vendor B,81974,51131,Rejected,Card
+TXN00104,2026-01-16,Administration,Training,Vendor E,10891,125436,Pending,Bank Transfer
+TXN00105,2026-03-24,Administration,Professional Fees,Vendor D,26932,61606,Pending,Card
+TXN00106,2026-03-21,Administration,Supplies,Vendor A,37136,61169,Approved,Card
+TXN00107,2026-01-31,Marketing,Professional Fees,Vendor A,107146,117405,Pending,UPI
+TXN00108,2026-03-28,HR,Utilities,Vendor A,77771,102314,Rejected,Bank Transfer
+TXN00109,2026-04-29,Technology,Training,Vendor B,78968,34859,Approved,Card
+TXN00110,2026-04-05,Operations,Travel,Vendor D,40047,39539,Approved,Bank Transfer
+TXN00111,2026-04-19,HR,Training,Vendor B,14474,47920,Approved,Card
+TXN00112,2026-04-30,Operations,Travel,Vendor E,57359,37592,Pending,Card
+TXN00113,2026-01-28,Marketing,Supplies,Vendor B,108447,166923,Pending,Card
+TXN00114,2026-04-19,Technology,Supplies,Vendor B,25538,87268,Pending,Bank Transfer
+TXN00115,2026-04-27,HR,Professional Fees,Vendor B,124273,147637,Approved,UPI
+TXN00116,2026-01-16,HR,Professional Fees,Vendor C,86445,148299,Approved,Bank Transfer
+TXN00117,2026-03-04,Administration,Utilities,Vendor E,59509,149618,Rejected,Card
+TXN00118,2026-03-03,Technology,Utilities,Vendor D,69482,94334,Approved,Bank Transfer
+TXN00119,2026-02-12,Operations,Travel,Vendor B,124512,80305,Pending,Card
+TXN00120,2026-03-13,HR,Utilities,Vendor E,110587,9908,Pending,UPI
+TXN00121,2026-01-08,Technology,Supplies,Vendor B,14552,72316,Rejected,UPI
+TXN00122,2026-01-07,Marketing,Training,Vendor A,34375,151809,Rejected,Bank Transfer
+TXN00123,2026-02-20,HR,Supplies,Vendor D,86691,166806,Pending,UPI
+TXN00124,2026-04-17,Marketing,Software,Vendor D,31884,63533,Pending,UPI
+TXN00125,2026-02-27,Technology,Utilities,Vendor C,102836,17869,Pending,UPI
+TXN00126,2026-04-29,HR,Utilities,Vendor C,26288,54299,Rejected,Card
+TXN00127,2026-03-12,Operations,Utilities,Vendor A,96352,115048,Pending,Card
+TXN00128,2026-02-04,Administration,Training,Vendor E,135972,136078,Approved,Card
+TXN00129,2026-02-06,Marketing,Utilities,Vendor D,33327,144318,Pending,UPI
+TXN00130,2026-01-20,Administration,Software,Vendor C,108381,128099,Approved,UPI
+TXN00131,2026-04-21,Marketing,Utilities,Vendor E,104235,130192,Pending,Card
+TXN00132,2026-04-24,Operations,Training,Vendor A,132683,22438,Approved,Bank Transfer
+TXN00133,2026-03-19,Marketing,Utilities,Vendor D,142024,41309,Rejected,Bank Transfer
+TXN00134,2026-02-20,Administration,Utilities,Vendor E,34453,104504,Approved,Card
+TXN00135,2026-02-26,HR,Utilities,Vendor C,22030,51693,Rejected,Card
+TXN00136,2026-02-05,Administration,Travel,Vendor E,51411,116628,Pending,Bank Transfer
+TXN00137,2026-04-14,Operations,Software,Vendor A,93422,32260,Approved,UPI
+TXN00138,2026-01-14,Technology,Professional Fees,Vendor A,114444,155788,Approved,Card
+TXN00139,2026-01-12,Marketing,Professional Fees,Vendor C,18123,120717,Pending,Card
+TXN00140,2026-04-19,Operations,Training,Vendor A,49099,96679,Rejected,UPI
+TXN00141,2026-02-01,Operations,Travel,Vendor B,72099,32076,Pending,UPI
+TXN00142,2026-01-13,Technology,Training,Vendor A,57289,59609,Approved,UPI
+TXN00143,2026-01-07,HR,Utilities,Vendor D,100245,14497,Rejected,Card
+TXN00144,2026-03-21,Technology,Training,Vendor C,68001,64667,Approved,Bank Transfer
+TXN00145,2026-03-14,Operations,Supplies,Vendor C,70092,57921,Rejected,Card
+TXN00146,2026-01-23,HR,Software,Vendor A,76594,57288,Rejected,Card
+TXN00147,2026-04-16,Technology,Travel,Vendor D,100536,40917,Approved,Bank Transfer
+TXN00148,2026-02-04,Marketing,Training,Vendor E,29550,19368,Approved,UPI
+TXN00149,2026-02-19,Marketing,Supplies,Vendor E,52943,139300,Rejected,Card
+TXN00150,2026-03-30,Technology,Training,Vendor B,141615,53756,Approved,Card
+TXN00151,2026-02-06,HR,Training,Vendor B,139102,76731,Rejected,UPI
+TXN00152,2026-04-06,Operations,Software,Vendor D,94866,47183,Approved,UPI
+TXN00153,2026-01-16,Technology,Supplies,Vendor E,68467,74491,Rejected,Bank Transfer
+TXN00154,2026-02-01,Operations,Utilities,Vendor C,135865,128436,Rejected,Bank Transfer
+TXN00155,2026-04-03,Marketing,Software,Vendor D,137359,150776,Rejected,Card
+TXN00156,2026-01-31,HR,Utilities,Vendor E,94399,147377,Approved,Card
+TXN00157,2026-03-11,Operations,Professional Fees,Vendor E,84206,130269,Pending,UPI
+TXN00158,2026-02-05,Marketing,Training,Vendor E,29893,153068,Approved,Bank Transfer
+TXN00159,2026-03-12,HR,Travel,Vendor B,28063,92128,Approved,UPI
+TXN00160,2026-03-05,Technology,Professional Fees,Vendor D,147331,58328,Rejected,Card
+TXN00161,2026-01-27,Operations,Professional Fees,Vendor C,111795,94087,Rejected,Bank Transfer
+TXN00162,2026-03-10,Marketing,Utilities,Vendor A,114678,77462,Pending,Bank Transfer
+TXN00163,2026-03-15,Administration,Software,Vendor A,28543,93557,Approved,UPI
+TXN00164,2026-03-29,Operations,Supplies,Vendor C,129702,36944,Pending,Bank Transfer
+TXN00165,2026-04-25,Administration,Software,Vendor B,38770,65540,Approved,Card
+TXN00166,2026-01-13,HR,Utilities,Vendor D,105343,169614,Approved,Card
+TXN00167,2026-02-26,Operations,Travel,Vendor E,115842,108737,Rejected,Bank Transfer
+TXN00168,2026-03-17,Technology,Training,Vendor C,13088,118140,Approved,UPI
+TXN00169,2026-01-22,Technology,Travel,Vendor C,65492,112501,Rejected,UPI
+TXN00170,2026-01-24,Marketing,Supplies,Vendor A,143778,144979,Rejected,UPI
+TXN00171,2026-02-26,Administration,Software,Vendor E,99956,65019,Rejected,UPI
+TXN00172,2026-01-30,Technology,Utilities,Vendor A,17859,157883,Rejected,Card
+TXN00173,2026-04-28,Technology,Professional Fees,Vendor C,21147,152819,Approved,Card
+TXN00174,2026-01-04,HR,Professional Fees,Vendor D,18045,81435,Pending,Bank Transfer
+TXN00175,2026-02-17,Operations,Professional Fees,Vendor E,146549,13620,Approved,Bank Transfer
+TXN00176,2026-01-05,Administration,Supplies,Vendor A,60449,93456,Approved,Card
+TXN00177,2026-01-29,HR,Utilities,Vendor B,106016,71927,Rejected,Card
+TXN00178,2026-02-19,Marketing,Professional Fees,Vendor C,57824,75640,Pending,UPI
+TXN00179,2026-02-10,Operations,Software,Vendor B,43716,111677,Approved,Bank Transfer
+TXN00180,2026-02-18,HR,Supplies,Vendor B,84080,159070,Rejected,UPI
+TXN00181,2026-01-07,Operations,Software,Vendor B,51624,95812,Approved,Card
+TXN00182,2026-01-26,Technology,Supplies,Vendor A,95621,118529,Rejected,Card
+TXN00183,2026-03-29,Marketing,Supplies,Vendor B,129479,127849,Pending,Bank Transfer
+TXN00184,2026-04-28,Technology,Training,Vendor D,125192,27398,Rejected,Card
+TXN00185,2026-04-22,Operations,Supplies,Vendor C,104168,130431,Approved,Card
+TXN00186,2026-04-19,Operations,Supplies,Vendor D,147655,107097,Pending,UPI
+TXN00187,2026-03-21,Operations,Training,Vendor A,117006,90307,Approved,UPI
+TXN00188,2026-03-20,HR,Professional Fees,Vendor E,120036,21279,Rejected,Bank Transfer
+TXN00189,2026-04-13,Marketing,Professional Fees,Vendor D,103716,17086,Rejected,Bank Transfer
+TXN00190,2026-01-23,Administration,Software,Vendor D,138609,48068,Rejected,UPI
+TXN00191,2026-01-09,Operations,Professional Fees,Vendor E,10141,53991,Rejected,UPI
+TXN00192,2026-02-14,Technology,Travel,Vendor E,143376,146342,Rejected,Bank Transfer
+TXN00193,2026-01-23,HR,Professional Fees,Vendor E,117242,100227,Approved,Bank Transfer
+TXN00194,2026-03-12,Marketing,Travel,Vendor D,98200,114017,Approved,Card
+TXN00195,2026-03-08,HR,Travel,Vendor C,13264,151697,Rejected,UPI
+TXN00196,2026-01-04,Marketing,Travel,Vendor B,50870,150853,Approved,UPI
+TXN00197,2026-03-09,Administration,Training,Vendor E,19213,144787,Approved,Card
+TXN00198,2026-02-04,Technology,Training,Vendor D,32499,23415,Pending,UPI
+TXN00199,2026-01-17,Marketing,Travel,Vendor A,103148,68420,Pending,Card
+TXN00200,2026-01-29,Administration,Travel,Vendor D,20757,158706,Pending,Bank Transfer
+TXN00201,2026-02-01,Administration,Software,Vendor C,144656,119602,Rejected,Card
+TXN00202,2026-01-06,HR,Software,Vendor D,100911,75501,Pending,UPI
+TXN00203,2026-02-19,Operations,Professional Fees,Vendor B,144456,116820,Rejected,Card
+TXN00204,2026-02-23,HR,Utilities,Vendor A,139183,55419,Approved,Card
+TXN00205,2026-01-31,Technology,Supplies,Vendor A,68378,146130,Approved,Card
+TXN00206,2026-04-16,Marketing,Travel,Vendor D,109005,167779,Rejected,Bank Transfer
+TXN00207,2026-02-09,Operations,Supplies,Vendor A,32333,81881,Rejected,UPI
+TXN00208,2026-02-16,Marketing,Utilities,Vendor E,91177,21922,Pending,Bank Transfer
+TXN00209,2026-01-20,HR,Supplies,Vendor B,103430,146355,Rejected,Card
+TXN00210,2026-04-05,HR,Professional Fees,Vendor C,135241,11160,Approved,Card
+TXN00211,2026-03-04,HR,Supplies,Vendor B,69093,42211,Pending,Bank Transfer
+TXN00212,2026-03-25,Administration,Travel,Vendor D,103892,42333,Approved,Bank Transfer
+TXN00213,2026-01-07,Administration,Software,Vendor E,109418,20503,Pending,Bank Transfer
+TXN00214,2026-03-09,Administration,Travel,Vendor A,77046,140009,Pending,Bank Transfer
+TXN00215,2026-01-31,Marketing,Supplies,Vendor D,131460,111775,Rejected,Card
+TXN00216,2026-02-21,HR,Supplies,Vendor B,125545,110769,Approved,UPI
+TXN00217,2026-03-30,Operations,Utilities,Vendor A,89326,92988,Approved,Bank Transfer
+TXN00218,2026-02-07,HR,Travel,Vendor E,118432,148673,Rejected,Bank Transfer
+TXN00219,2026-01-10,Technology,Utilities,Vendor E,43245,52398,Approved,Card
+TXN00220,2026-04-06,Marketing,Supplies,Vendor B,139899,122436,Approved,UPI
+TXN00221,2026-03-07,HR,Professional Fees,Vendor B,46731,100181,Pending,UPI
+TXN00222,2026-02-04,Administration,Utilities,Vendor C,123217,164555,Approved,Card
+TXN00223,2026-04-10,Operations,Software,Vendor E,108655,117768,Rejected,Card
+TXN00224,2026-01-04,Technology,Travel,Vendor A,55394,152519,Pending,Bank Transfer
+TXN00225,2026-01-28,Administration,Professional Fees,Vendor A,31071,53219,Approved,Card
+TXN00226,2026-03-16,Marketing,Supplies,Vendor C,142177,90421,Pending,UPI
+TXN00227,2026-04-15,Administration,Software,Vendor A,105590,91763,Rejected,UPI
+TXN00228,2026-04-30,Administration,Supplies,Vendor C,80033,137564,Pending,Bank Transfer
+TXN00229,2026-01-01,HR,Training,Vendor A,15883,150947,Pending,Card
+TXN00230,2026-03-29,Operations,Utilities,Vendor D,14230,139664,Pending,Bank Transfer
+TXN00231,2026-03-08,Operations,Software,Vendor E,80161,18313,Approved,Bank Transfer
+TXN00232,2026-02-23,Technology,Professional Fees,Vendor B,109508,25917,Rejected,UPI
+TXN00233,2026-03-12,Administration,Utilities,Vendor E,32296,66601,Pending,Bank Transfer
+TXN00234,2026-04-14,Marketing,Software,Vendor C,72785,121386,Approved,Card
+TXN00235,2026-01-01,HR,Utilities,Vendor E,146506,27083,Rejected,Bank Transfer
+TXN00236,2026-04-14,Administration,Supplies,Vendor A,79798,83102,Approved,UPI
+TXN00237,2026-03-11,Operations,Training,Vendor C,33862,27740,Pending,UPI
+TXN00238,2026-03-02,Technology,Utilities,Vendor E,120324,23212,Rejected,Card
+TXN00239,2026-03-16,Operations,Travel,Vendor D,86241,138909,Pending,Bank Transfer
+TXN00240,2026-02-13,Marketing,Travel,Vendor C,90262,76009,Pending,UPI

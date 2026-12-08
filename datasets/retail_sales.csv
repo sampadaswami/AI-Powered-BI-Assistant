@@ -1,0 +1,241 @@
+Order_ID,Order_Date,Region,Category,Product,Quantity,Unit_Price,Discount_Pct,Channel,Sales_Amount
+ORD00001,2026-04-01,North,Home,Phone,2,9269,15,Marketplace,15757.3
+ORD00002,2026-03-12,West,Sports,Chair,3,1247,0,Marketplace,3741.0
+ORD00003,2026-04-02,West,Home,Shoes,5,11575,0,Marketplace,57875.0
+ORD00004,2026-02-25,South,Home,Chair,7,2857,15,Store,16999.15
+ORD00005,2026-01-03,West,Home,Coffee,6,11023,20,Marketplace,52910.4
+ORD00006,2026-01-08,North,Home,Phone,2,2335,0,Marketplace,4670.0
+ORD00007,2026-04-01,West,Electronics,Phone,7,11210,0,Store,78470.0
+ORD00008,2026-01-24,North,Electronics,Coffee,6,22529,15,Online,114897.9
+ORD00009,2026-01-13,East,Electronics,Phone,6,685,20,Online,3288.0
+ORD00010,2026-03-25,West,Electronics,Shoes,7,16522,0,Online,115654.0
+ORD00011,2026-01-20,South,Grocery,Laptop,1,13777,15,Online,11710.45
+ORD00012,2026-04-17,East,Grocery,Fitness Band,4,16019,15,Store,54464.6
+ORD00013,2026-02-07,West,Grocery,Phone,1,3390,0,Online,3390.0
+ORD00014,2026-02-27,East,Fashion,Laptop,2,24504,5,Marketplace,46557.6
+ORD00015,2026-02-22,South,Home,Phone,3,18045,0,Marketplace,54135.0
+ORD00016,2026-02-16,North,Fashion,Fitness Band,7,14031,0,Marketplace,98217.0
+ORD00017,2026-03-15,East,Grocery,Fitness Band,5,4147,5,Online,19698.25
+ORD00018,2026-04-11,West,Electronics,Shoes,5,23341,15,Online,99199.25
+ORD00019,2026-01-30,South,Electronics,Fitness Band,1,5716,10,Store,5144.4
+ORD00020,2026-01-05,South,Grocery,Fitness Band,2,16381,0,Online,32762.0
+ORD00021,2026-03-29,North,Fashion,Fitness Band,1,4836,20,Online,3868.8
+ORD00022,2026-03-13,South,Sports,Phone,7,11267,15,Online,67038.65
+ORD00023,2026-02-23,East,Fashion,Coffee,3,771,0,Store,2313.0
+ORD00024,2026-04-27,West,Fashion,Phone,6,17524,20,Store,84115.2
+ORD00025,2026-02-10,West,Grocery,Chair,1,20914,20,Marketplace,16731.2
+ORD00026,2026-02-21,West,Fashion,Coffee,7,10878,5,Online,72338.7
+ORD00027,2026-04-14,East,Fashion,Phone,4,20451,10,Marketplace,73623.6
+ORD00028,2026-02-06,North,Fashion,Laptop,5,4932,10,Online,22194.0
+ORD00029,2026-04-29,North,Grocery,Shoes,6,1365,15,Marketplace,6961.5
+ORD00030,2026-02-14,East,Electronics,Laptop,2,1524,15,Marketplace,2590.8
+ORD00031,2026-03-30,East,Home,Fitness Band,4,1022,15,Marketplace,3474.8
+ORD00032,2026-03-10,South,Fashion,Shoes,5,23108,5,Online,109763.0
+ORD00033,2026-04-04,East,Fashion,Laptop,6,13699,5,Store,78084.3
+ORD00034,2026-04-16,West,Sports,Laptop,4,9269,10,Marketplace,33368.4
+ORD00035,2026-01-19,East,Grocery,Fitness Band,5,6276,5,Store,29811.0
+ORD00036,2026-03-29,South,Electronics,Shoes,4,20967,0,Store,83868.0
+ORD00037,2026-02-20,West,Grocery,Phone,3,11491,10,Marketplace,31025.7
+ORD00038,2026-02-11,South,Sports,Phone,1,10935,5,Online,10388.25
+ORD00039,2026-04-02,North,Grocery,Chair,6,6833,15,Store,34848.3
+ORD00040,2026-02-15,East,Electronics,Shoes,2,1817,5,Marketplace,3452.3
+ORD00041,2026-01-20,East,Home,Phone,3,14585,20,Online,35004.0
+ORD00042,2026-03-18,West,Home,Shoes,2,13976,15,Online,23759.2
+ORD00043,2026-04-24,North,Electronics,Coffee,5,20508,15,Marketplace,87159.0
+ORD00044,2026-03-17,East,Grocery,Fitness Band,1,2348,15,Store,1995.8
+ORD00045,2026-02-07,West,Electronics,Phone,4,21996,20,Store,70387.2
+ORD00046,2026-01-14,East,Fashion,Fitness Band,3,18191,15,Store,46387.05
+ORD00047,2026-02-01,West,Fashion,Coffee,5,18188,20,Online,72752.0
+ORD00048,2026-03-11,North,Sports,Shoes,4,9886,20,Online,31635.2
+ORD00049,2026-02-02,North,Sports,Shoes,2,11737,15,Store,19952.9
+ORD00050,2026-03-31,South,Grocery,Coffee,5,20017,20,Marketplace,80068.0
+ORD00051,2026-02-14,West,Fashion,Phone,6,9434,0,Marketplace,56604.0
+ORD00052,2026-01-16,West,Grocery,Coffee,4,2723,0,Online,10892.0
+ORD00053,2026-03-19,East,Grocery,Chair,5,8422,15,Online,35793.5
+ORD00054,2026-04-04,North,Fashion,Fitness Band,4,807,15,Store,2743.8
+ORD00055,2026-04-17,West,Fashion,Laptop,4,4185,0,Marketplace,16740.0
+ORD00056,2026-01-18,West,Electronics,Laptop,2,3206,5,Online,6091.4
+ORD00057,2026-04-07,South,Home,Chair,5,19028,15,Store,80869.0
+ORD00058,2026-01-11,West,Home,Fitness Band,2,23558,5,Store,44760.2
+ORD00059,2026-04-22,North,Grocery,Phone,7,8797,20,Store,49263.2
+ORD00060,2026-03-08,East,Fashion,Laptop,3,6970,20,Marketplace,16728.0
+ORD00061,2026-01-20,East,Grocery,Laptop,2,19456,5,Marketplace,36966.4
+ORD00062,2026-04-04,South,Sports,Coffee,2,14782,10,Online,26607.6
+ORD00063,2026-04-08,North,Grocery,Fitness Band,1,9101,10,Online,8190.9
+ORD00064,2026-03-15,West,Sports,Phone,2,9847,10,Store,17724.6
+ORD00065,2026-02-23,West,Grocery,Chair,2,24190,15,Store,41123.0
+ORD00066,2026-03-14,West,Home,Shoes,3,5522,0,Store,16566.0
+ORD00067,2026-04-02,South,Sports,Shoes,1,12462,10,Store,11215.8
+ORD00068,2026-01-12,East,Grocery,Fitness Band,2,4102,15,Online,6973.4
+ORD00069,2026-01-02,West,Home,Coffee,7,16517,5,Store,109838.05
+ORD00070,2026-03-11,North,Grocery,Chair,2,14908,20,Store,23852.8
+ORD00071,2026-04-11,West,Sports,Coffee,7,6023,0,Marketplace,42161.0
+ORD00072,2026-03-03,East,Fashion,Shoes,6,11680,15,Marketplace,59568.0
+ORD00073,2026-01-03,South,Electronics,Coffee,1,2299,15,Online,1954.15
+ORD00074,2026-01-02,West,Electronics,Coffee,3,23990,15,Marketplace,61174.5
+ORD00075,2026-03-14,East,Grocery,Laptop,1,21080,15,Online,17918.0
+ORD00076,2026-04-02,North,Home,Shoes,3,20762,0,Store,62286.0
+ORD00077,2026-03-06,East,Electronics,Fitness Band,3,8069,5,Store,22996.65
+ORD00078,2026-01-27,South,Home,Chair,6,20523,5,Online,116981.1
+ORD00079,2026-02-01,South,Sports,Laptop,3,7034,5,Store,20046.9
+ORD00080,2026-02-25,South,Grocery,Coffee,6,1793,10,Online,9682.2
+ORD00081,2026-01-17,East,Sports,Chair,4,4316,5,Store,16400.8
+ORD00082,2026-02-24,West,Grocery,Fitness Band,6,11371,15,Marketplace,57992.1
+ORD00083,2026-01-19,South,Electronics,Laptop,3,13007,0,Online,39021.0
+ORD00084,2026-03-23,North,Electronics,Fitness Band,5,231,0,Marketplace,1155.0
+ORD00085,2026-03-29,East,Grocery,Phone,1,22811,10,Store,20529.9
+ORD00086,2026-04-14,East,Sports,Phone,1,21242,5,Marketplace,20179.9
+ORD00087,2026-01-25,North,Home,Laptop,6,10414,20,Store,49987.2
+ORD00088,2026-04-04,East,Fashion,Chair,7,6513,20,Store,36472.8
+ORD00089,2026-04-09,South,Sports,Chair,1,15342,10,Online,13807.8
+ORD00090,2026-01-26,East,Fashion,Phone,5,10800,0,Online,54000.0
+ORD00091,2026-04-17,North,Grocery,Phone,1,16066,20,Store,12852.8
+ORD00092,2026-01-28,North,Electronics,Phone,7,6017,15,Store,35801.15
+ORD00093,2026-02-04,North,Home,Phone,1,6757,15,Store,5743.45
+ORD00094,2026-02-21,West,Home,Chair,2,2338,10,Store,4208.4
+ORD00095,2026-04-08,East,Home,Laptop,6,15319,15,Online,78126.9
+ORD00096,2026-02-13,North,Sports,Laptop,1,23971,20,Online,19176.8
+ORD00097,2026-04-07,North,Grocery,Shoes,2,22467,0,Marketplace,44934.0
+ORD00098,2026-03-28,West,Grocery,Chair,7,14228,0,Store,99596.0
+ORD00099,2026-03-11,South,Sports,Coffee,1,3508,5,Store,3332.6
+ORD00100,2026-03-07,North,Home,Fitness Band,3,11568,15,Store,29498.4
+ORD00101,2026-03-01,East,Grocery,Shoes,7,10907,10,Store,68714.1
+ORD00102,2026-02-24,East,Sports,Coffee,7,19438,20,Online,108852.8
+ORD00103,2026-02-06,South,Electronics,Chair,1,7049,10,Store,6344.1
+ORD00104,2026-03-14,South,Sports,Shoes,6,12306,15,Online,62760.6
+ORD00105,2026-01-07,North,Sports,Shoes,7,12441,15,Store,74023.95
+ORD00106,2026-02-15,South,Home,Phone,2,21194,5,Online,40268.6
+ORD00107,2026-02-23,West,Grocery,Chair,4,23669,15,Marketplace,80474.6
+ORD00108,2026-04-13,West,Grocery,Coffee,5,20285,20,Marketplace,81140.0
+ORD00109,2026-04-17,North,Grocery,Chair,3,7779,20,Store,18669.6
+ORD00110,2026-03-31,South,Sports,Laptop,3,721,20,Store,1730.4
+ORD00111,2026-01-22,South,Grocery,Shoes,3,15289,10,Store,41280.3
+ORD00112,2026-04-06,East,Electronics,Fitness Band,6,12309,15,Store,62775.9
+ORD00113,2026-04-05,South,Fashion,Phone,1,23407,15,Online,19895.95
+ORD00114,2026-04-29,East,Home,Coffee,5,1050,5,Store,4987.5
+ORD00115,2026-03-14,East,Grocery,Coffee,4,15995,20,Marketplace,51184.0
+ORD00116,2026-03-24,North,Grocery,Chair,6,9766,15,Store,49806.6
+ORD00117,2026-02-07,North,Grocery,Phone,6,12955,10,Store,69957.0
+ORD00118,2026-03-20,East,Home,Coffee,3,9342,20,Online,22420.8
+ORD00119,2026-03-02,West,Electronics,Coffee,4,2091,10,Marketplace,7527.6
+ORD00120,2026-04-02,West,Fashion,Coffee,1,20001,15,Store,17000.85
+ORD00121,2026-01-08,East,Home,Coffee,4,445,5,Online,1691.0
+ORD00122,2026-03-17,South,Fashion,Phone,3,5846,5,Marketplace,16661.1
+ORD00123,2026-03-12,North,Home,Coffee,6,17648,20,Store,84710.4
+ORD00124,2026-04-25,West,Sports,Fitness Band,6,14757,20,Marketplace,70833.6
+ORD00125,2026-04-29,North,Fashion,Chair,3,14232,10,Store,38426.4
+ORD00126,2026-02-18,North,Sports,Shoes,7,11739,0,Marketplace,82173.0
+ORD00127,2026-03-05,South,Sports,Laptop,4,9930,5,Store,37734.0
+ORD00128,2026-02-14,East,Electronics,Chair,3,20683,5,Marketplace,58946.55
+ORD00129,2026-01-06,East,Sports,Coffee,5,14949,15,Marketplace,63533.25
+ORD00130,2026-01-11,North,Grocery,Laptop,4,20335,20,Online,65072.0
+ORD00131,2026-01-12,North,Fashion,Phone,7,11732,0,Marketplace,82124.0
+ORD00132,2026-04-24,North,Grocery,Chair,7,1796,15,Marketplace,10686.2
+ORD00133,2026-02-19,South,Electronics,Phone,1,14641,10,Online,13176.9
+ORD00134,2026-01-10,East,Home,Fitness Band,2,19974,0,Marketplace,39948.0
+ORD00135,2026-02-02,North,Fashion,Laptop,3,16842,20,Online,40420.8
+ORD00136,2026-04-20,North,Fashion,Chair,5,3862,10,Store,17379.0
+ORD00137,2026-03-31,East,Sports,Laptop,5,17142,5,Online,81424.5
+ORD00138,2026-02-12,West,Fashion,Fitness Band,7,16534,20,Marketplace,92590.4
+ORD00139,2026-02-11,East,Home,Chair,2,1613,0,Store,3226.0
+ORD00140,2026-04-29,East,Grocery,Shoes,5,1803,20,Online,7212.0
+ORD00141,2026-02-20,South,Grocery,Fitness Band,7,16272,0,Marketplace,113904.0
+ORD00142,2026-01-16,South,Home,Coffee,1,2151,5,Online,2043.45
+ORD00143,2026-03-22,East,Grocery,Laptop,5,23715,10,Marketplace,106717.5
+ORD00144,2026-01-30,East,Grocery,Laptop,5,23440,5,Marketplace,111340.0
+ORD00145,2026-03-18,West,Electronics,Laptop,1,7288,5,Online,6923.6
+ORD00146,2026-04-05,North,Grocery,Laptop,1,21525,5,Store,20448.75
+ORD00147,2026-03-10,North,Fashion,Chair,1,5285,0,Online,5285.0
+ORD00148,2026-02-16,East,Sports,Chair,2,11488,5,Marketplace,21827.2
+ORD00149,2026-03-15,West,Sports,Chair,5,2834,0,Online,14170.0
+ORD00150,2026-02-22,West,Grocery,Phone,7,5330,0,Store,37310.0
+ORD00151,2026-03-14,East,Grocery,Coffee,5,17995,5,Marketplace,85476.25
+ORD00152,2026-01-25,West,Electronics,Fitness Band,5,5725,5,Store,27193.75
+ORD00153,2026-04-02,West,Sports,Shoes,3,5651,20,Marketplace,13562.4
+ORD00154,2026-01-19,North,Fashion,Shoes,2,7367,15,Marketplace,12523.9
+ORD00155,2026-02-04,West,Grocery,Shoes,4,5757,15,Store,19573.8
+ORD00156,2026-04-14,North,Home,Shoes,5,8876,10,Store,39942.0
+ORD00157,2026-03-05,South,Sports,Fitness Band,7,10979,15,Store,65325.05
+ORD00158,2026-03-13,East,Electronics,Laptop,5,1853,5,Online,8801.75
+ORD00159,2026-03-24,South,Grocery,Laptop,7,22924,15,Store,136397.8
+ORD00160,2026-04-05,South,Home,Coffee,6,8236,20,Store,39532.8
+ORD00161,2026-01-10,North,Home,Laptop,7,10915,10,Marketplace,68764.5
+ORD00162,2026-02-13,West,Fashion,Phone,5,1368,10,Online,6156.0
+ORD00163,2026-03-30,North,Grocery,Laptop,2,11824,20,Store,18918.4
+ORD00164,2026-02-28,East,Electronics,Coffee,6,1515,0,Marketplace,9090.0
+ORD00165,2026-02-24,North,Electronics,Chair,5,7509,15,Marketplace,31913.25
+ORD00166,2026-04-20,East,Electronics,Fitness Band,6,21710,15,Marketplace,110721.0
+ORD00167,2026-04-26,East,Electronics,Phone,2,3205,10,Store,5769.0
+ORD00168,2026-04-19,West,Electronics,Chair,1,17040,0,Online,17040.0
+ORD00169,2026-01-07,North,Fashion,Coffee,7,18906,0,Store,132342.0
+ORD00170,2026-03-13,West,Electronics,Fitness Band,4,19081,0,Store,76324.0
+ORD00171,2026-01-17,South,Grocery,Chair,5,2481,10,Online,11164.5
+ORD00172,2026-03-23,South,Sports,Chair,1,17081,15,Marketplace,14518.85
+ORD00173,2026-01-30,West,Sports,Chair,7,24336,10,Store,153316.8
+ORD00174,2026-01-09,East,Fashion,Fitness Band,3,7978,5,Online,22737.3
+ORD00175,2026-03-20,West,Sports,Phone,1,20371,15,Online,17315.35
+ORD00176,2026-02-11,North,Sports,Shoes,2,16691,15,Online,28374.7
+ORD00177,2026-04-22,West,Home,Shoes,2,21953,10,Store,39515.4
+ORD00178,2026-03-10,West,Electronics,Fitness Band,4,22037,10,Online,79333.2
+ORD00179,2026-01-13,North,Electronics,Chair,5,5608,15,Online,23834.0
+ORD00180,2026-02-23,West,Grocery,Shoes,3,23178,20,Marketplace,55627.2
+ORD00181,2026-04-11,East,Grocery,Laptop,2,12076,5,Online,22944.4
+ORD00182,2026-02-06,North,Home,Chair,2,10359,0,Store,20718.0
+ORD00183,2026-03-22,East,Home,Coffee,2,454,20,Online,726.4
+ORD00184,2026-03-26,South,Grocery,Shoes,7,22066,20,Online,123569.6
+ORD00185,2026-02-05,North,Fashion,Fitness Band,4,1180,20,Marketplace,3776.0
+ORD00186,2026-01-29,West,Sports,Chair,1,18655,15,Online,15856.75
+ORD00187,2026-03-31,South,Grocery,Shoes,3,23760,10,Marketplace,64152.0
+ORD00188,2026-04-20,East,Fashion,Shoes,4,5474,20,Online,17516.8
+ORD00189,2026-02-18,South,Grocery,Chair,5,683,10,Store,3073.5
+ORD00190,2026-01-25,South,Grocery,Coffee,5,14148,0,Store,70740.0
+ORD00191,2026-03-04,East,Fashion,Coffee,6,22257,10,Marketplace,120187.8
+ORD00192,2026-03-28,South,Fashion,Coffee,2,7150,5,Online,13585.0
+ORD00193,2026-03-13,East,Fashion,Chair,1,17185,0,Marketplace,17185.0
+ORD00194,2026-03-01,East,Grocery,Shoes,4,5331,0,Store,21324.0
+ORD00195,2026-01-24,East,Electronics,Phone,3,8602,0,Marketplace,25806.0
+ORD00196,2026-03-29,East,Home,Fitness Band,3,12511,20,Marketplace,30026.4
+ORD00197,2026-03-09,West,Sports,Phone,7,12252,20,Marketplace,68611.2
+ORD00198,2026-02-18,North,Electronics,Coffee,7,15742,5,Store,104684.3
+ORD00199,2026-03-21,North,Home,Fitness Band,6,2755,5,Store,15703.5
+ORD00200,2026-02-12,South,Fashion,Phone,1,787,5,Online,747.65
+ORD00201,2026-01-21,East,Sports,Shoes,2,7098,5,Online,13486.2
+ORD00202,2026-03-19,West,Electronics,Phone,1,7857,10,Online,7071.3
+ORD00203,2026-02-02,South,Home,Coffee,2,18562,15,Marketplace,31555.4
+ORD00204,2026-04-26,West,Grocery,Phone,4,9758,20,Online,31225.6
+ORD00205,2026-02-08,North,Electronics,Phone,3,19506,20,Online,46814.4
+ORD00206,2026-03-24,East,Home,Phone,5,5815,10,Store,26167.5
+ORD00207,2026-01-24,East,Electronics,Phone,1,397,5,Online,377.15
+ORD00208,2026-01-02,West,Home,Phone,7,17969,0,Online,125783.0
+ORD00209,2026-04-29,North,Electronics,Fitness Band,1,12481,5,Online,11856.95
+ORD00210,2026-01-04,East,Grocery,Phone,4,5748,5,Online,21842.4
+ORD00211,2026-01-01,East,Fashion,Phone,5,16205,5,Online,76973.75
+ORD00212,2026-01-26,West,Fashion,Phone,7,14819,15,Marketplace,88173.05
+ORD00213,2026-01-10,West,Grocery,Coffee,1,10193,15,Store,8664.05
+ORD00214,2026-02-12,South,Sports,Chair,5,20724,10,Store,93258.0
+ORD00215,2026-04-01,East,Home,Shoes,7,22365,10,Marketplace,140899.5
+ORD00216,2026-01-20,North,Grocery,Laptop,7,23202,5,Marketplace,154293.3
+ORD00217,2026-04-30,North,Fashion,Fitness Band,6,8378,5,Marketplace,47754.6
+ORD00218,2026-04-25,North,Grocery,Phone,6,4516,5,Store,25741.2
+ORD00219,2026-02-17,East,Fashion,Coffee,1,10128,10,Marketplace,9115.2
+ORD00220,2026-02-01,East,Electronics,Shoes,7,5796,10,Online,36514.8
+ORD00221,2026-01-13,West,Sports,Shoes,3,11996,20,Store,28790.4
+ORD00222,2026-02-25,North,Fashion,Phone,1,6914,0,Store,6914.0
+ORD00223,2026-03-09,West,Fashion,Laptop,1,23380,10,Store,21042.0
+ORD00224,2026-01-17,West,Fashion,Phone,7,8631,15,Store,51354.45
+ORD00225,2026-04-27,North,Sports,Shoes,3,12675,0,Store,38025.0
+ORD00226,2026-02-06,North,Grocery,Coffee,5,7142,20,Online,28568.0
+ORD00227,2026-03-14,West,Electronics,Phone,4,5874,10,Marketplace,21146.4
+ORD00228,2026-03-07,West,Electronics,Shoes,1,17634,0,Marketplace,17634.0
+ORD00229,2026-03-24,West,Grocery,Laptop,7,9190,20,Store,51464.0
+ORD00230,2026-02-20,South,Electronics,Coffee,1,11870,15,Marketplace,10089.5
+ORD00231,2026-04-14,West,Electronics,Phone,1,21724,5,Store,20637.8
+ORD00232,2026-01-11,North,Grocery,Phone,1,1410,5,Marketplace,1339.5
+ORD00233,2026-03-19,West,Grocery,Chair,4,4251,0,Store,17004.0
+ORD00234,2026-03-31,South,Fashion,Shoes,4,5167,5,Marketplace,19634.6
+ORD00235,2026-04-04,North,Grocery,Shoes,6,4511,0,Marketplace,27066.0
+ORD00236,2026-04-27,North,Fashion,Phone,1,6350,10,Store,5715.0
+ORD00237,2026-04-21,East,Home,Coffee,7,950,5,Marketplace,6317.5
+ORD00238,2026-01-29,North,Electronics,Fitness Band,3,19337,0,Online,58011.0
+ORD00239,2026-02-14,North,Sports,Fitness Band,7,16275,5,Store,108228.75
+ORD00240,2026-01-27,North,Electronics,Phone,2,3407,5,Marketplace,6473.3

@@ -1,0 +1,241 @@
+Visit_ID,Visit_Date,Department,Visit_Type,Wait_Time_Minutes,Consultation_Minutes,Patient_Age,Billing_Amount,Visit_Outcome
+VIS00001,2026-02-28,Orthopedics,Emergency,148,47,78,2615,Follow-up Required
+VIS00002,2026-01-23,General Medicine,Follow-up,50,25,36,5206,Follow-up Required
+VIS00003,2026-01-13,General Medicine,Emergency,5,46,11,517,Admitted
+VIS00004,2026-03-28,Orthopedics,Emergency,11,8,12,2054,Follow-up Required
+VIS00005,2026-04-22,Orthopedics,Follow-up,122,26,62,870,Admitted
+VIS00006,2026-01-21,Cardiology,Follow-up,61,42,62,3650,Admitted
+VIS00007,2026-04-11,General Medicine,Emergency,13,42,58,5603,Admitted
+VIS00008,2026-03-12,Cardiology,OPD,15,44,86,4811,Discharged
+VIS00009,2026-02-26,Pediatrics,OPD,119,15,6,5953,Discharged
+VIS00010,2026-03-23,Orthopedics,Emergency,69,27,32,3410,Follow-up Required
+VIS00011,2026-01-29,General Medicine,Follow-up,42,7,17,857,Discharged
+VIS00012,2026-02-03,General Medicine,Follow-up,14,19,34,4049,Admitted
+VIS00013,2026-03-24,ENT,Follow-up,142,35,80,7079,Follow-up Required
+VIS00014,2026-04-09,ENT,OPD,101,8,67,4265,Follow-up Required
+VIS00015,2026-01-25,Orthopedics,Follow-up,118,36,30,5968,Follow-up Required
+VIS00016,2026-04-24,Cardiology,Emergency,95,43,60,1217,Admitted
+VIS00017,2026-04-04,Pediatrics,OPD,108,41,67,2241,Discharged
+VIS00018,2026-01-31,General Medicine,Emergency,38,47,69,2264,Follow-up Required
+VIS00019,2026-03-25,Cardiology,Emergency,59,35,82,2031,Admitted
+VIS00020,2026-02-11,Cardiology,Follow-up,96,35,14,4672,Discharged
+VIS00021,2026-02-17,Cardiology,OPD,91,8,48,7359,Follow-up Required
+VIS00022,2026-03-07,Cardiology,Emergency,30,22,74,4881,Follow-up Required
+VIS00023,2026-01-10,ENT,Emergency,27,43,50,549,Discharged
+VIS00024,2026-02-10,Orthopedics,OPD,23,13,82,7503,Admitted
+VIS00025,2026-01-05,Orthopedics,Emergency,128,16,76,1069,Discharged
+VIS00026,2026-04-15,General Medicine,Emergency,57,22,61,468,Follow-up Required
+VIS00027,2026-01-02,General Medicine,Emergency,121,40,88,766,Discharged
+VIS00028,2026-04-29,General Medicine,Follow-up,31,11,4,7390,Admitted
+VIS00029,2026-04-09,Orthopedics,OPD,38,40,79,5344,Admitted
+VIS00030,2026-02-26,Orthopedics,OPD,72,47,51,1288,Follow-up Required
+VIS00031,2026-02-22,ENT,Emergency,137,14,76,7116,Discharged
+VIS00032,2026-03-24,Cardiology,OPD,87,8,42,5917,Discharged
+VIS00033,2026-02-19,Pediatrics,Emergency,66,12,1,7281,Admitted
+VIS00034,2026-01-07,Cardiology,Follow-up,72,6,84,3571,Discharged
+VIS00035,2026-02-08,Orthopedics,Follow-up,24,36,60,3464,Discharged
+VIS00036,2026-03-24,Pediatrics,OPD,83,6,49,7950,Admitted
+VIS00037,2026-04-25,ENT,OPD,113,25,40,1310,Discharged
+VIS00038,2026-01-23,Pediatrics,Follow-up,127,30,42,1781,Follow-up Required
+VIS00039,2026-04-24,Cardiology,Follow-up,130,49,20,3163,Follow-up Required
+VIS00040,2026-02-19,Orthopedics,Follow-up,148,26,43,589,Admitted
+VIS00041,2026-01-07,Cardiology,Follow-up,13,14,78,5087,Follow-up Required
+VIS00042,2026-04-30,Orthopedics,Emergency,15,21,25,4588,Follow-up Required
+VIS00043,2026-04-11,Pediatrics,Follow-up,11,38,19,3727,Admitted
+VIS00044,2026-01-24,Orthopedics,Follow-up,93,19,86,6051,Follow-up Required
+VIS00045,2026-01-22,Orthopedics,Follow-up,10,47,78,4226,Admitted
+VIS00046,2026-04-08,Cardiology,Follow-up,8,14,59,6597,Admitted
+VIS00047,2026-03-07,Orthopedics,Follow-up,115,21,54,7763,Follow-up Required
+VIS00048,2026-01-08,ENT,Follow-up,80,27,63,7293,Discharged
+VIS00049,2026-04-11,Cardiology,Follow-up,110,10,23,4665,Admitted
+VIS00050,2026-04-11,General Medicine,Emergency,63,7,56,5680,Follow-up Required
+VIS00051,2026-02-18,General Medicine,OPD,126,14,39,3247,Discharged
+VIS00052,2026-01-12,ENT,Follow-up,6,46,16,7959,Discharged
+VIS00053,2026-02-08,General Medicine,Follow-up,80,15,12,2235,Admitted
+VIS00054,2026-01-02,Cardiology,Follow-up,140,45,62,497,Admitted
+VIS00055,2026-01-05,General Medicine,Follow-up,39,8,47,3257,Admitted
+VIS00056,2026-01-12,ENT,Follow-up,61,21,19,2966,Admitted
+VIS00057,2026-01-09,General Medicine,Follow-up,8,15,9,4267,Follow-up Required
+VIS00058,2026-03-28,ENT,OPD,78,38,13,1045,Follow-up Required
+VIS00059,2026-03-17,Pediatrics,OPD,127,15,50,6859,Discharged
+VIS00060,2026-02-12,Pediatrics,Emergency,115,18,40,5790,Discharged
+VIS00061,2026-03-28,Orthopedics,Emergency,66,19,84,7514,Discharged
+VIS00062,2026-01-19,ENT,Emergency,90,12,46,3912,Follow-up Required
+VIS00063,2026-04-10,General Medicine,OPD,82,23,85,2052,Follow-up Required
+VIS00064,2026-03-31,ENT,OPD,129,9,49,4388,Admitted
+VIS00065,2026-03-19,ENT,OPD,16,30,51,313,Follow-up Required
+VIS00066,2026-03-21,Cardiology,Emergency,14,28,84,2443,Follow-up Required
+VIS00067,2026-04-29,Pediatrics,Emergency,138,25,5,1961,Follow-up Required
+VIS00068,2026-01-11,General Medicine,OPD,9,8,32,7061,Admitted
+VIS00069,2026-04-03,General Medicine,Emergency,17,36,15,1949,Discharged
+VIS00070,2026-03-11,ENT,Follow-up,31,42,65,3884,Admitted
+VIS00071,2026-03-01,Orthopedics,Follow-up,48,23,52,6468,Follow-up Required
+VIS00072,2026-02-26,Pediatrics,Emergency,96,40,28,260,Discharged
+VIS00073,2026-04-13,Orthopedics,OPD,58,21,38,1710,Admitted
+VIS00074,2026-04-16,ENT,Emergency,94,47,70,1585,Follow-up Required
+VIS00075,2026-01-26,Cardiology,OPD,27,36,30,297,Discharged
+VIS00076,2026-04-15,General Medicine,Follow-up,31,47,57,4903,Discharged
+VIS00077,2026-04-13,Pediatrics,Follow-up,103,31,62,2373,Follow-up Required
+VIS00078,2026-02-21,Pediatrics,Follow-up,13,23,40,5187,Discharged
+VIS00079,2026-02-01,ENT,Follow-up,149,49,66,6138,Follow-up Required
+VIS00080,2026-03-08,Pediatrics,Emergency,82,41,37,6230,Discharged
+VIS00081,2026-04-13,General Medicine,Follow-up,99,16,63,2810,Admitted
+VIS00082,2026-02-18,Pediatrics,Follow-up,135,33,41,1837,Admitted
+VIS00083,2026-04-03,Pediatrics,Emergency,64,40,38,7790,Admitted
+VIS00084,2026-01-26,ENT,Follow-up,31,14,51,1094,Admitted
+VIS00085,2026-04-17,Cardiology,Follow-up,97,7,19,5688,Admitted
+VIS00086,2026-03-27,ENT,Follow-up,67,28,74,3639,Admitted
+VIS00087,2026-02-24,Orthopedics,OPD,49,38,80,7666,Discharged
+VIS00088,2026-03-23,ENT,Emergency,126,16,20,808,Discharged
+VIS00089,2026-01-29,Orthopedics,Emergency,82,33,26,3535,Discharged
+VIS00090,2026-01-11,Cardiology,OPD,123,11,28,5250,Discharged
+VIS00091,2026-01-01,Pediatrics,Emergency,33,23,76,3001,Discharged
+VIS00092,2026-04-08,General Medicine,OPD,94,39,66,6776,Discharged
+VIS00093,2026-03-26,Orthopedics,Follow-up,61,8,47,7278,Admitted
+VIS00094,2026-04-20,Orthopedics,Follow-up,113,33,35,3505,Follow-up Required
+VIS00095,2026-04-28,Pediatrics,OPD,38,23,73,3297,Admitted
+VIS00096,2026-02-19,General Medicine,OPD,67,20,57,614,Admitted
+VIS00097,2026-01-23,ENT,Emergency,33,16,3,5945,Admitted
+VIS00098,2026-02-08,Pediatrics,Follow-up,113,32,88,7459,Follow-up Required
+VIS00099,2026-01-26,Pediatrics,OPD,14,37,13,1629,Discharged
+VIS00100,2026-01-26,Cardiology,Follow-up,23,14,47,7556,Follow-up Required
+VIS00101,2026-04-29,Cardiology,Follow-up,85,37,64,2807,Follow-up Required
+VIS00102,2026-04-05,General Medicine,OPD,21,28,77,2878,Admitted
+VIS00103,2026-02-16,ENT,Emergency,146,40,11,1523,Admitted
+VIS00104,2026-01-24,ENT,OPD,85,20,2,6006,Follow-up Required
+VIS00105,2026-04-05,General Medicine,Follow-up,20,44,75,6933,Admitted
+VIS00106,2026-04-13,Orthopedics,Follow-up,122,9,59,1752,Admitted
+VIS00107,2026-04-14,ENT,Follow-up,30,15,9,2654,Admitted
+VIS00108,2026-02-10,ENT,Follow-up,136,43,58,6333,Admitted
+VIS00109,2026-02-04,Orthopedics,OPD,111,48,73,2142,Discharged
+VIS00110,2026-01-24,Orthopedics,Follow-up,71,47,48,943,Follow-up Required
+VIS00111,2026-01-30,General Medicine,Emergency,132,43,42,7910,Follow-up Required
+VIS00112,2026-04-30,Cardiology,Emergency,83,21,8,5734,Follow-up Required
+VIS00113,2026-02-06,General Medicine,Follow-up,25,36,31,7684,Admitted
+VIS00114,2026-04-13,Cardiology,Follow-up,148,17,23,2320,Admitted
+VIS00115,2026-01-27,Cardiology,Emergency,71,45,25,4254,Discharged
+VIS00116,2026-02-12,Pediatrics,OPD,135,8,54,4143,Discharged
+VIS00117,2026-02-19,General Medicine,Follow-up,115,12,13,7532,Discharged
+VIS00118,2026-01-28,General Medicine,OPD,77,27,4,5139,Follow-up Required
+VIS00119,2026-02-23,Cardiology,Follow-up,13,44,75,4169,Discharged
+VIS00120,2026-03-23,ENT,Follow-up,50,38,46,6775,Discharged
+VIS00121,2026-03-10,Orthopedics,OPD,37,8,66,6941,Follow-up Required
+VIS00122,2026-03-14,ENT,Follow-up,43,16,50,3825,Admitted
+VIS00123,2026-03-27,Orthopedics,Emergency,119,27,28,6374,Admitted
+VIS00124,2026-04-10,Orthopedics,OPD,55,48,88,4132,Follow-up Required
+VIS00125,2026-04-26,Cardiology,Emergency,104,5,66,1493,Discharged
+VIS00126,2026-03-15,Pediatrics,OPD,12,33,87,1630,Follow-up Required
+VIS00127,2026-01-04,ENT,Emergency,147,23,38,7933,Admitted
+VIS00128,2026-02-18,Cardiology,OPD,25,46,52,3013,Discharged
+VIS00129,2026-02-10,General Medicine,OPD,65,11,2,4986,Discharged
+VIS00130,2026-02-20,Orthopedics,Emergency,78,46,81,4075,Admitted
+VIS00131,2026-02-03,ENT,OPD,9,38,33,6682,Admitted
+VIS00132,2026-02-06,Pediatrics,Emergency,68,34,55,3517,Follow-up Required
+VIS00133,2026-03-22,ENT,Follow-up,62,23,2,5530,Admitted
+VIS00134,2026-01-27,Cardiology,Emergency,47,15,51,4551,Discharged
+VIS00135,2026-03-10,Orthopedics,OPD,51,25,56,7912,Discharged
+VIS00136,2026-02-11,Cardiology,Follow-up,75,33,35,7885,Follow-up Required
+VIS00137,2026-03-28,Pediatrics,OPD,7,36,32,3507,Admitted
+VIS00138,2026-03-24,ENT,Emergency,50,20,69,985,Follow-up Required
+VIS00139,2026-04-28,Pediatrics,Follow-up,28,14,81,3683,Discharged
+VIS00140,2026-04-30,Orthopedics,Emergency,146,27,15,3899,Follow-up Required
+VIS00141,2026-04-16,General Medicine,Emergency,13,39,83,6052,Discharged
+VIS00142,2026-04-16,General Medicine,Emergency,20,22,17,235,Follow-up Required
+VIS00143,2026-02-08,Orthopedics,OPD,145,5,47,3058,Admitted
+VIS00144,2026-01-25,Cardiology,OPD,45,5,59,1136,Discharged
+VIS00145,2026-01-07,ENT,OPD,61,12,77,3585,Discharged
+VIS00146,2026-04-05,Cardiology,OPD,127,22,67,2257,Discharged
+VIS00147,2026-04-30,General Medicine,OPD,120,30,87,2825,Admitted
+VIS00148,2026-01-16,General Medicine,Emergency,64,8,8,7562,Discharged
+VIS00149,2026-01-03,ENT,Emergency,31,18,76,677,Discharged
+VIS00150,2026-04-16,ENT,Emergency,40,46,89,6875,Follow-up Required
+VIS00151,2026-04-30,Cardiology,OPD,22,23,4,6520,Admitted
+VIS00152,2026-02-02,Orthopedics,OPD,124,17,71,211,Admitted
+VIS00153,2026-01-08,Cardiology,Emergency,133,18,1,5416,Admitted
+VIS00154,2026-02-28,Orthopedics,Follow-up,134,6,20,5829,Discharged
+VIS00155,2026-02-26,General Medicine,OPD,87,20,33,7001,Admitted
+VIS00156,2026-01-18,General Medicine,OPD,22,23,68,1003,Follow-up Required
+VIS00157,2026-03-16,Cardiology,Follow-up,54,6,53,643,Follow-up Required
+VIS00158,2026-03-02,Cardiology,Follow-up,139,37,15,4336,Admitted
+VIS00159,2026-02-05,General Medicine,Emergency,140,5,45,1137,Discharged
+VIS00160,2026-04-26,General Medicine,OPD,59,47,70,3127,Discharged
+VIS00161,2026-04-05,Pediatrics,OPD,12,22,22,391,Discharged
+VIS00162,2026-04-14,General Medicine,OPD,123,23,27,6582,Admitted
+VIS00163,2026-02-27,General Medicine,OPD,64,15,78,2800,Admitted
+VIS00164,2026-02-16,Orthopedics,Emergency,126,21,18,4116,Discharged
+VIS00165,2026-02-08,ENT,Emergency,67,14,29,2067,Discharged
+VIS00166,2026-01-12,ENT,Follow-up,49,8,34,6017,Admitted
+VIS00167,2026-04-17,Orthopedics,Emergency,145,8,56,3926,Admitted
+VIS00168,2026-03-15,Cardiology,Emergency,76,49,52,5835,Follow-up Required
+VIS00169,2026-02-26,Pediatrics,Follow-up,38,9,45,6904,Admitted
+VIS00170,2026-03-29,Orthopedics,Follow-up,55,6,53,7272,Follow-up Required
+VIS00171,2026-01-26,General Medicine,OPD,64,36,64,6018,Follow-up Required
+VIS00172,2026-04-19,Orthopedics,Emergency,75,6,32,5475,Discharged
+VIS00173,2026-04-19,Orthopedics,Emergency,119,39,36,1668,Follow-up Required
+VIS00174,2026-04-01,Pediatrics,OPD,42,5,66,5293,Admitted
+VIS00175,2026-01-18,Cardiology,OPD,48,39,32,3973,Admitted
+VIS00176,2026-04-17,ENT,OPD,47,35,43,3060,Follow-up Required
+VIS00177,2026-02-06,Pediatrics,Follow-up,100,44,13,3680,Admitted
+VIS00178,2026-03-30,General Medicine,OPD,13,17,40,4273,Follow-up Required
+VIS00179,2026-02-12,Cardiology,OPD,42,41,78,614,Discharged
+VIS00180,2026-02-14,Pediatrics,OPD,22,43,61,1211,Admitted
+VIS00181,2026-03-06,ENT,OPD,80,40,81,2402,Admitted
+VIS00182,2026-04-28,ENT,Emergency,121,38,64,6334,Discharged
+VIS00183,2026-02-28,Orthopedics,OPD,55,40,51,5827,Follow-up Required
+VIS00184,2026-02-03,Orthopedics,Emergency,69,40,87,518,Admitted
+VIS00185,2026-04-28,Cardiology,Emergency,75,20,83,7012,Discharged
+VIS00186,2026-02-26,Cardiology,Follow-up,44,12,6,1160,Discharged
+VIS00187,2026-03-16,Cardiology,OPD,47,19,14,6619,Discharged
+VIS00188,2026-03-16,General Medicine,OPD,16,35,86,3492,Admitted
+VIS00189,2026-04-10,Pediatrics,Emergency,118,21,52,5916,Discharged
+VIS00190,2026-03-14,Orthopedics,OPD,84,48,20,3596,Discharged
+VIS00191,2026-01-14,Cardiology,OPD,35,40,76,6385,Admitted
+VIS00192,2026-03-24,Orthopedics,Emergency,104,42,11,7834,Admitted
+VIS00193,2026-02-14,Orthopedics,Emergency,73,23,52,396,Follow-up Required
+VIS00194,2026-03-10,Cardiology,OPD,45,14,60,5263,Discharged
+VIS00195,2026-01-23,Orthopedics,Emergency,146,48,3,7117,Admitted
+VIS00196,2026-01-16,Cardiology,Emergency,58,7,22,3643,Follow-up Required
+VIS00197,2026-02-19,ENT,Follow-up,64,41,67,1816,Discharged
+VIS00198,2026-04-08,General Medicine,OPD,91,27,58,7625,Admitted
+VIS00199,2026-04-18,Cardiology,Follow-up,39,34,5,1494,Follow-up Required
+VIS00200,2026-03-26,Cardiology,Emergency,98,14,41,7688,Discharged
+VIS00201,2026-01-28,ENT,Follow-up,131,5,37,1994,Discharged
+VIS00202,2026-01-18,Orthopedics,Follow-up,25,5,87,4630,Discharged
+VIS00203,2026-01-27,General Medicine,Follow-up,122,25,55,2032,Admitted
+VIS00204,2026-03-20,ENT,Follow-up,71,12,69,2436,Follow-up Required
+VIS00205,2026-04-01,Cardiology,Emergency,140,34,22,492,Follow-up Required
+VIS00206,2026-01-28,ENT,OPD,81,21,41,3437,Follow-up Required
+VIS00207,2026-01-16,Cardiology,Follow-up,85,8,66,1815,Follow-up Required
+VIS00208,2026-03-03,Cardiology,Follow-up,63,35,60,7401,Discharged
+VIS00209,2026-03-14,ENT,Emergency,113,48,17,7252,Admitted
+VIS00210,2026-02-25,ENT,Emergency,110,12,5,5336,Discharged
+VIS00211,2026-04-11,General Medicine,OPD,33,37,1,6366,Follow-up Required
+VIS00212,2026-01-22,Orthopedics,OPD,94,14,47,2375,Follow-up Required
+VIS00213,2026-04-04,Orthopedics,Follow-up,94,47,7,6099,Discharged
+VIS00214,2026-02-18,Cardiology,OPD,82,13,73,4080,Follow-up Required
+VIS00215,2026-02-11,Orthopedics,OPD,75,9,38,1052,Discharged
+VIS00216,2026-02-05,Orthopedics,Emergency,86,40,45,5656,Admitted
+VIS00217,2026-02-21,Orthopedics,Follow-up,9,6,26,2422,Admitted
+VIS00218,2026-03-30,Cardiology,OPD,136,14,38,3452,Discharged
+VIS00219,2026-04-21,Cardiology,Follow-up,49,16,36,659,Admitted
+VIS00220,2026-01-07,Cardiology,Emergency,40,10,23,4830,Follow-up Required
+VIS00221,2026-03-22,ENT,OPD,35,18,87,2000,Discharged
+VIS00222,2026-02-08,ENT,Follow-up,125,42,41,7974,Admitted
+VIS00223,2026-03-05,Orthopedics,Emergency,78,43,61,1091,Discharged
+VIS00224,2026-01-04,Orthopedics,Emergency,70,36,70,1254,Follow-up Required
+VIS00225,2026-01-13,Orthopedics,OPD,78,27,62,5161,Discharged
+VIS00226,2026-03-18,ENT,Emergency,52,11,64,5498,Admitted
+VIS00227,2026-01-11,General Medicine,OPD,60,8,44,5764,Discharged
+VIS00228,2026-04-21,Pediatrics,OPD,112,18,12,7003,Discharged
+VIS00229,2026-03-22,Orthopedics,OPD,139,30,15,1198,Admitted
+VIS00230,2026-03-06,ENT,Emergency,128,47,30,4388,Follow-up Required
+VIS00231,2026-04-17,Pediatrics,OPD,15,6,42,3736,Admitted
+VIS00232,2026-04-22,Orthopedics,Emergency,91,14,36,4044,Discharged
+VIS00233,2026-03-25,Cardiology,Follow-up,55,35,89,422,Follow-up Required
+VIS00234,2026-03-14,Orthopedics,Follow-up,139,41,37,2725,Follow-up Required
+VIS00235,2026-02-07,ENT,Emergency,76,5,67,6189,Discharged
+VIS00236,2026-04-10,ENT,OPD,41,27,86,4306,Follow-up Required
+VIS00237,2026-01-13,General Medicine,Emergency,105,46,57,3861,Follow-up Required
+VIS00238,2026-03-02,ENT,Emergency,14,40,73,6071,Discharged
+VIS00239,2026-03-15,General Medicine,Emergency,107,49,71,7989,Admitted
+VIS00240,2026-04-14,Cardiology,Follow-up,89,19,24,6180,Discharged
